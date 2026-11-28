@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="Real Black Friday and Cyber Monday 2026 deals, checked 28 Nov 2026 at Amazon, Walmart, Best Buy and Target — with an honest verdict on whether each one is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <h1 class="brand"><span class="paw">🐾</span> DealHound</h1>
+    <p class="tagline">Real Black Friday &amp; Cyber Monday deals, sniffed out and checked — with an honest verdict on every price.</p>
+    <p class="sale-dates">
+      <span>Black Friday · Fri 27 Nov 2026</span>
+      <span>Cyber Monday · Mon 30 Nov 2026</span>
+      <span>31 deals · 4 stores</span>
+    </p>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <div class="search-row">
+      <input type="search" id="search" placeholder="Search deals — try “airpods”, “lego” or “tv”…" aria-label="Search deals">
+      <select id="store-filter" aria-label="Filter by store">
+        <option value="all">All stores</option>
+      </select>
+      <select id="discount-filter" aria-label="Filter by minimum discount">
+        <option value="">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+      <select id="sort" aria-label="Sort deals">
+        <option value="best">Best deals first</option>
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Most money saved</option>
+        <option value="price-low">Price: low to high</option>
+        <option value="price-high">Price: high to low</option>
+      </select>
+    </div>
+    <div class="chips" id="category-chips" aria-label="Filter by category"></div>
+    <div class="controls-row">
+      <p class="summary" id="summary"></p>
+      <button type="button" class="clear" id="clear-filters">Clear all filters</button>
+    </div>
+  </section>
+
+  <section class="deal-grid" id="deal-grid" aria-live="polite"></section>
+
+  <section class="how">
+    <h2>How we check a deal</h2>
+    <p id="checked-note"></p>
+    <p>Every discount is computed from the two prices shown, so the percentage always adds up. “New low” means the lowest price our source has tracked for that item; “List price inflated” means the cut is real but the “was” price is a list price the item rarely sold at. Prices can change or sell out — the store link opens the product at its store so you can see the live price before you buy.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>DealHound — an independent deal finder built for make.fun's Black Friday deal finder bounty.</p>
+  <p><a href="https://make.fun/bounty/black-friday-deal-finder-01?ref=keen-badger-89-8798">See the bounty on make.fun</a> · Prices in US dollars · No prices are fetched from anywhere at run time; every deal is in this site's own files.</p>
+</footer>
+</body>
+</html>
